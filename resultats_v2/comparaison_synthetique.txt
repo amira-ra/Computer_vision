@@ -1,0 +1,17 @@
+## controle v1
+simple           n= 40 IoU=0.9869 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95:100.0% non détectés= 0 proportions= 7.1% | scènes vides acceptées=3/20
+bois             n= 40 IoU=0.9155 >=0.5: 92.5% >=0.75: 92.5% >=0.9: 85.0% >=0.95: 82.5% non détectés= 0 proportions= 8.8% | scènes vides acceptées=12/20
+blanc_sur_blanc  n= 40 IoU=0.9015 >=0.5: 90.0% >=0.75: 90.0% >=0.9: 90.0% >=0.95: 85.0% non détectés= 0 proportions= 3.4% | scènes vides acceptées=1/20
+table_ronde      n= 40 IoU=0.9114 >=0.5: 92.5% >=0.75: 90.0% >=0.9: 90.0% >=0.95: 77.5% non détectés= 0 proportions= 5.2% | scènes vides acceptées=0/20
+objets           n= 40 IoU=0.3498 >=0.5: 30.0% >=0.75: 15.0% >=0.9:  7.5% >=0.95:  7.5% non détectés= 0 proportions= 0.7% | scènes vides acceptées=19/20
+gros_plan        n= 40 IoU=0.5822 >=0.5: 47.5% >=0.75: 47.5% >=0.9: 45.0% >=0.95: 45.0% non détectés= 0 proportions= 6.2% | scènes vides acceptées=8/20
+TOTAL            n=240 IoU=0.7746 >=0.5: 75.4% >=0.75: 72.5% >=0.9: 69.6% >=0.95: 66.2% non détectés= 0 proportions= 6.4% | scènes vides acceptées=43/120
+CSV : resultats_v2/synthetique/controle_v1.csv
+## controle v2 (final)
+simple           n=40 IoU=0.9929 >=0.5:100.0% >=0.9:100.0% scènes vides acceptées=0/20
+bois             n=40 IoU=0.9894 >=0.5:100.0% >=0.9:100.0% scènes vides acceptées=3/20
+blanc_sur_blanc  n=40 IoU=0.9357 >=0.5:95.0% >=0.9:95.0% scènes vides acceptées=0/20
+table_ronde      n=40 IoU=0.9855 >=0.5:100.0% >=0.9:100.0% scènes vides acceptées=0/20
+objets           n=40 IoU=0.9488 >=0.5:97.5% >=0.9:95.0% scènes vides acceptées=1/20
+gros_plan        n=40 IoU=0.9660 >=0.5:97.5% >=0.9:97.5% scènes vides acceptées=5/20
+TOTAL            n=240 IoU=0.9697 >=0.5:98.3% >=0.9:97.9% scènes vides acceptées=9/120

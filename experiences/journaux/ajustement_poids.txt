@@ -1,0 +1,14 @@
+caractéristique           livré   refait
+support                    3.60     3.59
+contraste                  4.70     4.70
+rupture                    2.30     2.23
+clarte                     0.35     0.34
+encre                      2.00     2.11
+angles                    -4.10    -4.21
+log_aire                   1.15     1.18
+prolongement             -12.00   -12.22
+double_prolongement       -2.20    -2.23
+Sélection sur un échantillon de candidats, avant recalage et sans refus :
+  dev                  n=240  livré IoU=0.9754  >=0,9 : 99.2 %  |  refait IoU=0.9754  >=0,9 : 99.2 %
+  sampleDataset (1/6)  n= 98  livré IoU=0.9788  >=0,9 : 100.0 %  |  refait IoU=0.9787  >=0,9 : 100.0 %
+  controle             n=240  livré IoU=0.9772  >=0,9 : 99.2 %  |  refait IoU=0.9772  >=0,9 : 99.2 %

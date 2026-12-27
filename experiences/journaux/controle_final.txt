@@ -1,0 +1,23 @@
+Contrôle final sur une copie neuve de l'archive (Linux, Python 3.13.18)
+numpy==2.5.5
+opencv-python==5.1.0.95
+
+$ python -m unittest
+Ran 19 tests in 4.385s
+
+OK
+
+$ python verifier_empreintes.py
+220/220 fichiers identiques
+
+$ python evaluate_smartdoc.py sampleDataset        (une exécution par vidéo, CSV réunis)
+588 images : CSV identique octet par octet à resultats_v2/smartdoc/metriques.csv
+
+$ python evaluate_synthetique.py sampleDataset --partition controle
+240 images : IoU=0.9697, >=0,9 : 97.9 %
+CSV identique octet par octet à resultats_v2/synthetique/controle_v2.csv
+
+Ligne de commande : --demo (3/3 images) et --format a4 (1/1) s'exécutent.
+
+Non rejoué : testDataset (absent de l'environnement de contrôle). Ces résultats viennent de
+l'exécution locale de l'auteur du projet.

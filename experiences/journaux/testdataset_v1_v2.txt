@@ -1,0 +1,20 @@
+--- background01 (219 images)
+avant  IoU=0.6370 >=0.5: 68.5% >=0.75: 57.5% >=0.9: 39.3% >=0.95: 22.8% détection=100.0% échecs=0 faux positifs(<0,1)=41 mal localisés=28 coins moy=180.2px méd=32.9px
+après  IoU=0.9765 >=0.5: 99.5% >=0.75: 99.5% >=0.9: 96.3% >=0.95: 95.4% détection= 99.5% échecs=1 faux positifs(<0,1)=0 mal localisés=0 coins moy=4.8px méd=2.6px
+--- background02 (214 images)
+avant  IoU=0.6115 >=0.5: 61.7% >=0.75: 55.6% >=0.9: 45.8% >=0.95: 35.5% détection= 97.2% échecs=6 faux positifs(<0,1)=13 mal localisés=63 coins moy=226.5px méd=23.7px
+après  IoU=0.9721 >=0.5: 99.1% >=0.75: 99.1% >=0.9: 99.1% >=0.95: 96.7% détection= 99.1% échecs=2 faux positifs(<0,1)=0 mal localisés=0 coins moy=3.5px méd=3.0px
+--- background03 (213 images)
+avant  IoU=0.9522 >=0.5: 97.2% >=0.75: 96.2% >=0.9: 92.0% >=0.95: 89.7% détection=100.0% échecs=0 faux positifs(<0,1)=4 mal localisés=2 coins moy=20.0px méd=2.5px
+après  IoU=0.9870 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95: 99.1% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=2.8px méd=2.3px
+--- background04 (153 images)
+avant  IoU=0.6881 >=0.5: 75.2% >=0.75: 54.2% >=0.9: 24.2% >=0.95: 17.0% détection=100.0% échecs=0 faux positifs(<0,1)=11 mal localisés=27 coins moy=125.5px méd=53.9px
+après  IoU=0.6150 >=0.5: 68.0% >=0.75: 58.2% >=0.9: 35.3% >=0.95: 29.4% détection= 76.5% échecs=36 faux positifs(<0,1)=0 mal localisés=13 coins moy=99.1px méd=34.3px
+--- background05 (98 images)
+avant  IoU=0.1143 >=0.5:  2.0% >=0.75:  0.0% >=0.9:  0.0% >=0.95:  0.0% détection=100.0% échecs=0 faux positifs(<0,1)=53 mal localisés=43 coins moy=630.0px méd=739.3px
+après  IoU=0.1701 >=0.5:  3.1% >=0.75:  2.0% >=0.9:  0.0% >=0.95:  0.0% détection= 77.6% échecs=22 faux positifs(<0,1)=6 mal localisés=67 coins moy=650.2px méd=704.7px
+--- TOTAL (897 images)
+avant  IoU=0.6574 >=0.5: 67.6% >=0.75: 59.4% >=0.9: 46.5% >=0.95: 38.2% détection= 99.3% échecs=6 faux positifs(<0,1)=122 mal localisés=163 coins moy=192.8px méd=27.4px
+après  IoU=0.8282 >=0.5: 83.6% >=0.75: 81.8% >=0.9: 76.9% >=0.95: 74.9% détection= 93.2% échecs=61 faux positifs(<0,1)=6 mal localisés=80 coins moy=75.8px méd=3.0px
+Écart moyen +0.1708 ; mieux (> 0,01) : 507 ; moins bien (< -0,01) : 119 ; pire recul -0.9891
+IC 95 % de l'écart, 150 vidéos rééchantillonnées : [+0.1279 ; +0.2148]

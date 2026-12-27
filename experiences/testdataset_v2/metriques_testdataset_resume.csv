@@ -1,0 +1,7 @@
+background,videos,frames,detections,detection_rate_pct,mean_image_iou,median_image_iou,success_iou_ge_0_5_pct,missed,false_positive_iou_lt_0_1,mislocalized_iou_0_1_to_0_5,mean_corner_error_px,median_corner_error_px,mean_ordered_corner_error_px
+GLOBAL,150,897,836,93.2,0.828201,0.984216,83.61,61,6,80,75.814,3.05,146.165
+background01,30,219,218,99.54,0.976547,0.987629,99.54,1,0,0,4.773,2.647,4.773
+background02,30,214,212,99.07,0.972134,0.983579,99.07,2,0,0,3.457,2.963,3.457
+background03,30,213,213,100.0,0.986961,0.989155,100.0,0,0,0,2.804,2.302,2.804
+background04,30,153,117,76.47,0.615049,0.838932,67.97,36,0,13,99.078,34.342,601.757
+background05,30,98,76,77.55,0.17011,0.180727,3.06,22,6,67,650.228,704.734,650.228

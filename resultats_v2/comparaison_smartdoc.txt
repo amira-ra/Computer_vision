@@ -1,0 +1,14 @@
+--- datasheet001 (214 images)
+avant  IoU=0.9791 >=0.5:100.0% >=0.75:100.0% >=0.9: 97.7% >=0.95: 95.3% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=4.8px méd=3.5px
+après  IoU=0.9868 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95:100.0% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=3.0px méd=2.9px
+--- letter001 (176 images)
+avant  IoU=0.9849 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95:100.0% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=3.1px méd=2.9px
+après  IoU=0.9857 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95:100.0% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=3.0px méd=2.4px
+--- magazine001 (198 images)
+avant  IoU=0.9299 >=0.5: 96.0% >=0.75: 90.9% >=0.9: 84.8% >=0.95: 77.3% détection=100.0% échecs=0 faux positifs(<0,1)=1 mal localisés=7 coins moy=24.7px méd=2.9px
+après  IoU=0.9844 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95: 99.0% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=3.2px méd=2.5px
+--- TOTAL (588 images)
+avant  IoU=0.9643 >=0.5: 98.6% >=0.75: 96.9% >=0.9: 94.0% >=0.95: 90.6% détection=100.0% échecs=0 faux positifs(<0,1)=1 mal localisés=7 coins moy=11.0px méd=3.1px
+après  IoU=0.9856 >=0.5:100.0% >=0.75:100.0% >=0.9:100.0% >=0.95: 99.7% détection=100.0% échecs=0 faux positifs(<0,1)=0 mal localisés=0 coins moy=3.1px méd=2.7px
+Écart moyen +0.0213 ; mieux (> 0,01) : 99 ; moins bien (< -0,01) : 51 ; pire recul -0.0330
+IC 95 % de l'écart, 3 vidéos rééchantillonnées : [+0.0008 ; +0.0544]  (trop peu de vidéos pour conclure)
